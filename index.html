@@ -1,53 +1,118 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Ad Page</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Google AdSense -->
+    <!-- Google AdSense Verification Code -->
     <script async
         src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9243072392601630"
         crossorigin="anonymous"></script>
 
+    <title>My Ad Website</title>
+
     <style>
-        body{
-            margin:0;
-            background:#111;
-            display:flex;
-            justify-content:center;
-            align-items:center;
-            height:100vh;
-            font-family:Arial;
-            color:white;
-            flex-direction:column;
+        body {
+            margin: 0;
+            padding: 0;
+            background: #111;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
         }
 
-        .ad-box{
-            width:320px;
-            height:250px;
-            background:#222;
-            border-radius:15px;
-            padding:10px;
+        header {
+            padding: 40px 20px;
+            background: #1c1c1c;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #cccccc;
+        }
+
+        .content {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card {
+            background: #222;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 15px;
+        }
+
+        .ad-box {
+            margin-top: 30px;
+            padding: 20px;
+            background: #1f1f1f;
+            border-radius: 15px;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            background: #1c1c1c;
+            color: #888;
         }
     </style>
 </head>
+
 <body>
 
-<h1>My Ad Website</h1>
+    <header>
+        <h1>Welcome to My Website</h1>
+        <p>A simple website created with HTML and Google AdSense</p>
+    </header>
 
-<div class="ad-box">
+    <div class="content">
 
-    <ins class="adsbygoogle"
-         style="display:block"
-         data-ad-client="ca-pub-9243072392601630"
-         data-ad-slot="1234567890"
-         data-ad-format="auto"
-         data-full-width-responsive="true"></ins>
+        <div class="card">
+            <h2>About This Website</h2>
+            <p>
+                This website was created to learn web development and Google AdSense integration.
+                It contains simple content and advertisement support.
+            </p>
+        </div>
 
-    <script>
-         (adsbygoogle = window.adsbygoogle || []).push({});
-    </script>
+        <div class="card">
+            <h2>Features</h2>
+            <p>
+                • Simple design<br>
+                • Mobile friendly<br>
+                • Google AdSense ready<br>
+                • Hosted using GitHub Pages
+            </p>
+        </div>
 
-</div>
+        <div class="ad-box">
+
+            <!-- Google Ad -->
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-9243072392601630"
+                 data-ad-slot="1234567890"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+
+            <script>
+                (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 My Website
+    </footer>
 
 </body>
 </html>
